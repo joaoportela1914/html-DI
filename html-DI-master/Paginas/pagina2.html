@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página 2</title>
+    <link rel="stylesheet" type="text/css" href="../style.css"/>
+</head>
+<body>
+    <!--Tabela-->
+<table border="34">
+    <tr align="center">
+            <th>1</th>
+            <th>2</th>
+            <th>3</th>
+    <tr>
+        <tr align="center">
+
+        <td>Carro</td>
+        <td>Moto </td>
+        <td>Caminhão </td>
+    </tr>
+    <tr align="center">
+        <td>4 rodas</td>
+        <td>2 rodas</td>
+        <td>8 rodas</td>
+    </tr>
+    <tr align="center">
+        <td>4 portas</td>
+        <td>Sem portas</td>
+        <td>2 portas</td>
+    </tr>
+</table>    
+    <!--Formulário-->
+<form action="arquivo.sql" method="post">
+    <h3 align="center">Formulário</h3>
+    <p >Nome: <input type="text" placeholder="Digite seu nome" size="40"/> </p>
+    <p>Telefone: <input type="tel" maxlength="14" placeholder="(00)00000-0000" size="38"  /></p>
+    <p>Data de nascimento: <input type="date" name="Datanascimento" /></p>
+    <p>Senha: <input type="password" maxlenght="8"/><small>Até 8 caracteres</small></p>
+    <p>Email: <input type="email" name="email"/></p>
+    <p>Idade  <input type="number" /></p>
+    <p>Comentários: <textarea rows="5" rols="10">
+  </textarea></p>
+  <br>
+    <!--Estrutura de opções-->
+    <p> Gênero:
+        <br>
+    <input type="radio" name="genero" value="Masculino"/> Masculino
+    <br>
+    <input type="radio" name="genero" value="Feminino"/> Femininos
+    <br>
+    <input type="radio" name="genero" value="Outros"/> Outros
+    <br>
+    </p>
+    <!--Estruturas de seleção-->
+    <p> Estado de nascimento:
+        <select>
+            <option></option>
+            <option value="DF">DF</option>
+            <option value="PE">PE</option>
+            <option value="GO">GO</option>
+            <option value="MG">MG</option>          
+        </select>
+    <br>
+    </p>
+    <!--Estrutura de Check box-->
+    <p>
+        <input type="checkbox" name="termos"/>
+        Aceito todos os termos desse formulário
+        <br>
+        <input type="checkbox" name="termos"/>
+        Aceito o contrato LGBD.
+    </p>
+    <br>
+    <input type="reset" name="reset">
+    <input type="submit" name="submit">
+
+    
+</form>
+<br>
+<br>
+<br>
+<!--Estrutura de FieldSet-->
+<fieldset>
+    <legend>Formulário central</legend>
+    <label>Nome: <input type="text" placeholder="Digite seu nome" size="40"/> </p><label>
+    <label>    <p>Telefone: <input type="tel" maxlength="14" placeholder="(00)00000-0000" size="38"  /></p><label>
+        <label>   <p>Data de nascimento: <input type="date" name="Datanascimento" /></p><label>
+</fieldset>
+</body>
+</html>
