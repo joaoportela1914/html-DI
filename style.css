@@ -1,4 +1,8 @@
 /*Introdução de elementos*/
+* {
+    margin: 10 auto;
+    padding: 0;
+}
 body {
     background-color: rgb(0, 152, 179);
     border: 5px rgb(255, 0, 0) solid;
@@ -8,13 +12,17 @@ body {
 /*Requisição id*/
 #bodyindex{
     background-color: antiquewhite;
+    text-align: left;
+    border-width: 10px;
+    margin: 20px auto;  
+    border-color: rgb(153, 0, 0);
 }
 h3{
     text-align:"center";
     color:rgb(255, 254, 254);
 }
 p{
-    color:rgb(22, 20, 22);
+    color:cadetblue;
 }
 table tr{
     text-align: center;
@@ -47,5 +55,49 @@ table tr{
     top:25px;
     left:0px;
     background-color: rgb(255, 255, 255);
-    
+
+}
+.menu li:hover ul {
+    display: block;
+}
+.menu li ul li {
+    border: 1px solid brown;
+    display: block;
+    width: 100 px;
+}
+/*Estrutura do rodape*/
+.rodape {
+    background-color: black;
+    color:aliceblue;
+    height: auto;
+    width: 100%;
+    font-size: 11px;
+}
+.rodape a{
+    text-decoration: none;
+    color: cadetblue;
+    margin-bottom: 5px; 
+}
+.rodape-div{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    align-items: stretch;
+    padding: 60px 10px 40px 10px;
+}
+.rodape-div-1, .rodape-div-2, .rodape-div-3, .rodape-div4 {
+    display: flex;
+    width: calc(100% / 4 - 20px);
+    padding: 10px
+}
+.rodape span {
+    color:bisque;
+}
+.rodape-direito {
+    width: calc(100px - 20px);
+    background-color: aquamarine;
+    padding: 10px;
+    margin:0px;
+    text-align: center;
+
 }
